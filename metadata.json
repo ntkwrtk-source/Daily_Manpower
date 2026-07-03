@@ -1,0 +1,6 @@
+{
+  "name": "ระบบจัดการกำลังพลและการลงเวลา",
+  "description": "แอปพลิเคชันจัดการกำลังพลและลงเวลาปฏิบัติงาน (Attendance Marking & Production Line Monitor) พร้อมสถิติภาพรวมและการจัดการกะงาน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
